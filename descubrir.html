@@ -1,199 +1,316 @@
 
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explora la biblioteca musical de ACORDE y descubre canciones para cada emoción.">
+    <title>Descubrir | ACORDE</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="estilo.css">
-    <title>ACORDE - Descubrir</title>
 </head>
-
 <body>
 
-    <header>
-        <div class="identidad">
-            <h1>ACORDE</h1>
-            <p>Cada emoción tiene su banda sonora</p>
-        </div>
+    <header class="site-header">
+        <a href="index.html" class="brand">
+            <span class="brand-mark">A</span>
+            <span class="brand-name">ACORDE</span>
+        </a>
 
-        <nav>
+        <nav class="main-nav">
             <a href="index.html">Inicio</a>
-            <a href="descubrir.html">Descubrir</a>
+            <a href="descubrir.html" class="active">Descubrir</a>
             <a href="nosotros.html">Nosotros</a>
         </nav>
+
+        <a href="index.html#emociones" class="header-cta">Encuentra tu acorde <span>↗</span></a>
     </header>
 
-    <main>
-        <section class="biblioteca">
+    <main class="catalog-page">
 
-            <h2>Tu biblioteca musical</h2>
-            <p>Un recorrido por canciones para cada emoción y momento.</p>
+        <section class="catalog-hero">
+            <div class="catalog-hero-content">
+                <span class="section-kicker">EL UNIVERSO ACORDE</span>
+                <h1>Encuentra tu<br><span>próxima canción.</span></h1>
+                <p>Una colección de sonidos, artistas y emociones. Explora nuestra biblioteca y encuentra la música que conecta contigo.</p>
+                <a href="#biblioteca" class="catalog-hero-link">Explorar biblioteca <span>↓</span></a>
+            </div>
 
-            <table class="tabla-musical">
-
-                <thead>
-                    <tr>
-                        <th>Portada</th>
-                        <th>Canción</th>
-                        <th>Artista</th>
-                        <th>Emoción</th>
-                        <th>Explorar</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-
-                    <tr>
-                        <td><img src="img/vivir-mi-vida.jpg" alt="Vivir mi vida" class="portada-tabla"></td>
-                        <td>Vivir mi vida</td>
-                        <td>Marc Anthony</td>
-                        <td><span class="etiqueta-emocion">Feliz</span></td>
-                        <td><a href="feliz.html">Ver canciones</a></td>
-                    </tr>
-
-                    <tr>
-                        <td><img src="img/ni-borracho.jpg" alt="Ni borracho" class="portada-tabla"></td>
-                        <td>Ni borracho</td>
-                        <td>Quevedo</td>
-                        <td><span class="etiqueta-emocion">Feliz</span></td>
-                        <td><a href="feliz.html">Ver canciones</a></td>
-                    </tr>
-
-                    <tr>
-                        <td><img src="img/caminando-por-la-vida.jpg" alt="Caminando por la vida" class="portada-tabla"></td>
-                        <td>Caminando por la vida</td>
-                        <td>Melendi</td>
-                        <td><span class="etiqueta-emocion">Feliz</span></td>
-                        <td><a href="feliz.html">Ver canciones</a></td>
-                    </tr>
-
-                    <tr>
-                        <td><img src="img/fabiola.jpg" alt="Fabiola" class="portada-tabla"></td>
-                        <td>Fabiola</td>
-                        <td>Cruzzi</td>
-                        <td><span class="etiqueta-emocion">Triste</span></td>
-                        <td><a href="triste.html">Ver canciones</a></td>
-                    </tr>
-
-                    <tr>
-                        <td><img src="img/secuelas.jpg" alt="Secuelas" class="portada-tabla"></td>
-                        <td>Secuelas</td>
-                        <td>Sazza</td>
-                        <td><span class="etiqueta-emocion">Triste</span></td>
-                        <td><a href="triste.html">Ver canciones</a></td>
-                    </tr>
-
-                    <tr>
-                        <td><img src="img/el-polvo-de-los-dias-raros.jpg" alt="El polvo de los días raros" class="portada-tabla"></td>
-                        <td>El polvo de los días raros</td>
-                        <td>Leiva</td>
-                        <td><span class="etiqueta-emocion">Triste</span></td>
-                        <td><a href="triste.html">Ver canciones</a></td>
-                    </tr>
-
-
-                    <tr>
-                        <td><img src="img/tornado.jpg" alt="Tornado" class="portada-tabla"></td>
-                        <td>Tornado</td>
-                        <td>Flavio Rodríguez y Cruzzi</td>
-                        <td><span class="etiqueta-emocion">Relajado</span></td>
-                        <td><a href="relajado.html">Ver canciones</a></td>
-                    </tr>
-
-                    <tr>
-                        <td><img src="img/malibu.jpg" alt="Malibú" class="portada-tabla"></td>
-                        <td>Malibú</td>
-                        <td>rusowsky</td>
-                        <td><span class="etiqueta-emocion">Relajado</span></td>
-                        <td><a href="relajado.html">Ver canciones</a></td>
-                    </tr>
-
-                    <tr>
-                        <td><img src="img/nino.jpg" alt="Niño" class="portada-tabla"></td>
-                        <td>Niño</td>
-                        <td>Milo J</td>
-                        <td><span class="etiqueta-emocion">Relajado</span></td>
-                        <td><a href="relajado.html">Ver canciones</a></td>
-                    </tr>
-
-                    <tr>
-                        <td><img src="img/halo.jpg" alt="Halo" class="portada-tabla"></td>
-                        <td>Halo</td>
-                        <td>Quevedo y La Pantera</td>
-                        <td><span class="etiqueta-emocion">Motivado</span></td>
-                        <td><a href="motivado.html">Ver canciones</a></td>
-                    </tr>
-
-                    <tr>
-                        <td><img src="img/romeo-y-julieta.jpg" alt="Romeo y Julieta" class="portada-tabla"></td>
-                        <td>Romeo y Julieta</td>
-                        <td>Eladio Carrión</td>
-                        <td><span class="etiqueta-emocion">Motivado</span></td>
-                        <td><a href="motivado.html">Ver canciones</a></td>
-                    </tr>
-
-                    <tr>
-                        <td><img src="img/erotika.jpg" alt="EROTIKA" class="portada-tabla"></td>
-                        <td>EROTIKA</td>
-                        <td>Nathy Peluso</td>
-                        <td><span class="etiqueta-emocion">Motivado</span></td>
-                        <td><a href="motivado.html">Ver canciones</a></td>
-                    </tr>
-
-                    <tr>
-                        <td><img src="img/te-regalo.jpg" alt="Te Regalo" class="portada-tabla"></td>
-                        <td>Te Regalo</td>
-                        <td>Rels B</td>
-                        <td><span class="etiqueta-emocion">Enamorado</span></td>
-                        <td><a href="enamorado.html">Ver canciones</a></td>
-                    </tr>
-
-                    <tr>
-                        <td><img src="img/still-loving-you.jpg" alt="Still Loving You" class="portada-tabla"></td>
-                        <td>Still Loving You</td>
-                        <td>Scorpions</td>
-                        <td><span class="etiqueta-emocion">Enamorado</span></td>
-                        <td><a href="enamorado.html">Ver canciones</a></td>
-                    </tr>
-
-                    <tr>
-                        <td><img src="img/lady-madrid.jpg" alt="Lady Madrid" class="portada-tabla"></td>
-                        <td>Lady Madrid</td>
-                        <td>Pereza</td>
-                        <td><span class="etiqueta-emocion">Enamorado</span></td>
-                        <td><a href="enamorado.html">Ver canciones</a></td>
-                    </tr>
-
-                    <tr>
-                        <td><img src="img/calmate.jpg" alt="Cálmate" class="portada-tabla"></td>
-                        <td>Cálmate</td>
-                        <td>Kaze y Figu</td>
-                        <td><span class="etiqueta-emocion">Estresado</span></td>
-                        <td><a href="estresado.html">Ver canciones</a></td>
-                    </tr>
-
-                    <tr>
-                        <td><img src="img/what-you-wont-do-for-love.jpg" alt="What You Won't Do for Love" class="portada-tabla"></td>
-                        <td>What You Won't Do for Love</td>
-                        <td>Bobby Caldwell</td>
-                        <td><span class="etiqueta-emocion">Estresado</span></td>
-                        <td><a href="estresado.html">Ver canciones</a></td>
-                    </tr>
-
-                    <tr>
-                        <td><img src="img/loving-you.jpg" alt="Loving You" class="portada-tabla"></td>
-                        <td>Loving You</td>
-                        <td>Michael Jackson</td>
-                        <td><span class="etiqueta-emocion">Estresado</span></td>
-                        <td><a href="estresado.html">Ver canciones</a></td>
-                    </tr>
-
-                </tbody>
-            </table>
-
+            <div class="catalog-visual">
+                <div class="catalog-orbit orbit-one"></div>
+                <div class="catalog-orbit orbit-two"></div>
+                <div class="catalog-orbit orbit-three"></div>
+                <div class="catalog-visual-core">
+                    <span>♫</span>
+                </div>
+                <div class="catalog-floating-card floating-top">
+                    <span class="floating-icon">♫</span>
+                    <div>
+                        <strong>Tu música</strong>
+                        <small>Tu estado de ánimo</small>
+                    </div>
+                </div>
+                <div class="catalog-floating-card floating-bottom">
+                    <span class="floating-dot"></span>
+                    <div>
+                        <strong>18 canciones</strong>
+                        <small>6 universos emocionales</small>
+                    </div>
+                </div>
+            </div>
         </section>
+
+        <section class="catalog-stats">
+            <div>
+                <strong>18</strong>
+                <span>CANCIONES</span>
+            </div>
+            <div>
+                <strong>06</strong>
+                <span>EMOCIONES</span>
+            </div>
+            <div>
+                <strong>01</strong>
+                <span>UNIVERSO MUSICAL</span>
+            </div>
+        </section>
+
+        <section class="catalog-library" id="biblioteca">
+            <div class="catalog-heading">
+                <div>
+                    <span class="section-kicker">LA COLECCIÓN</span>
+                    <h2>Tu biblioteca musical<span>.</span></h2>
+                    <p>18 canciones seleccionadas para acompañar cada momento.</p>
+                </div>
+                <span class="catalog-count">01 — 18</span>
+            </div>
+
+            <div class="catalog-table-wrap">
+                <div class="catalog-table-head">
+                    <span>#</span>
+                    <span>CANCIÓN</span>
+                    <span>ARTISTA</span>
+                    <span>EMOCIÓN</span>
+                    <span>EXPLORAR</span>
+                </div>
+
+                <a class="catalog-track" href="feliz.html">
+                    <span class="track-number">01</span>
+                    <div class="track-main">
+                        <img src="img/vivir-mi-vida.jpg" alt="Portada de Vivir mi vida">
+                        <div><strong>Vivir mi vida</strong><small>3.0 · 2013</small></div>
+                    </div>
+                    <span class="track-artist">Marc Anthony</span>
+                    <span class="track-mood mood-happy">Feliz</span>
+                    <span class="track-explore">↗</span>
+                </a>
+
+                <a class="catalog-track" href="feliz.html">
+                    <span class="track-number">02</span>
+                    <div class="track-main">
+                        <img src="img/ni-borracho.jpg" alt="Portada de Ni borracho">
+                        <div><strong>Ni borracho</strong><small>Sencillo · 2025</small></div>
+                    </div>
+                    <span class="track-artist">Quevedo</span>
+                    <span class="track-mood mood-happy">Feliz</span>
+                    <span class="track-explore">↗</span>
+                </a>
+
+                <a class="catalog-track" href="feliz.html">
+                    <span class="track-number">03</span>
+                    <div class="track-main">
+                        <img src="img/caminando-por-la-vida.jpg" alt="Portada de Caminando por la vida">
+                        <div><strong>Caminando por la vida</strong><small>Que el cielo espere sentao · 2005</small></div>
+                    </div>
+                    <span class="track-artist">Melendi</span>
+                    <span class="track-mood mood-happy">Feliz</span>
+                    <span class="track-explore">↗</span>
+                </a>
+
+                <a class="catalog-track" href="triste.html">
+                    <span class="track-number">04</span>
+                    <div class="track-main">
+                        <img src="img/fabiola.jpg" alt="Portada de Fabiola">
+                        <div><strong>Fabiola</strong><small>Me Muevo Con Dios · 2023</small></div>
+                    </div>
+                    <span class="track-artist">Cruzzi</span>
+                    <span class="track-mood mood-sad">Triste</span>
+                    <span class="track-explore">↗</span>
+                </a>
+
+                <a class="catalog-track" href="triste.html">
+                    <span class="track-number">05</span>
+                    <div class="track-main">
+                        <img src="img/secuelas.jpg" alt="Portada de Secuelas">
+                        <div><strong>Secuelas</strong><small>Sencillo · 2026</small></div>
+                    </div>
+                    <span class="track-artist">Sazza</span>
+                    <span class="track-mood mood-sad">Triste</span>
+                    <span class="track-explore">↗</span>
+                </a>
+
+                <a class="catalog-track" href="triste.html">
+                    <span class="track-number">06</span>
+                    <div class="track-main">
+                        <img src="img/el-polvo-de-los-dias-raros.jpg" alt="Portada de El polvo de los días raros">
+                        <div><strong>El polvo de los días raros</strong><small>Gigante · 2025</small></div>
+                    </div>
+                    <span class="track-artist">Leiva</span>
+                    <span class="track-mood mood-sad">Triste</span>
+                    <span class="track-explore">↗</span>
+                </a>
+
+                <a class="catalog-track" href="relajado.html">
+                    <span class="track-number">07</span>
+                    <div class="track-main">
+                        <img src="img/tornado.jpg" alt="Portada de Tornado">
+                        <div><strong>Tornado</strong><small>Sencillo · 2026</small></div>
+                    </div>
+                    <span class="track-artist">Flavio Rodríguez y Cruzzi</span>
+                    <span class="track-mood mood-calm">Relajado</span>
+                    <span class="track-explore">↗</span>
+                </a>
+
+                <a class="catalog-track" href="relajado.html">
+                    <span class="track-number">08</span>
+                    <div class="track-main">
+                        <img src="img/malibu.jpg" alt="Portada de Malibú">
+                        <div><strong>Malibú</strong><small>Daisy · 2025</small></div>
+                    </div>
+                    <span class="track-artist">rusowsky</span>
+                    <span class="track-mood mood-calm">Relajado</span>
+                    <span class="track-explore">↗</span>
+                </a>
+
+                <a class="catalog-track" href="relajado.html">
+                    <span class="track-number">09</span>
+                    <div class="track-main">
+                        <img src="img/nino.jpg" alt="Portada de Niño">
+                        <div><strong>Niño</strong><small>La vida era más corta · 2025</small></div>
+                    </div>
+                    <span class="track-artist">Milo J</span>
+                    <span class="track-mood mood-calm">Relajado</span>
+                    <span class="track-explore">↗</span>
+                </a>
+
+                <a class="catalog-track" href="motivado.html">
+                    <span class="track-number">10</span>
+                    <div class="track-main">
+                        <img src="img/halo.jpg" alt="Portada de Halo">
+                        <div><strong>Halo</strong><small>Buenas Noches · 2024</small></div>
+                    </div>
+                    <span class="track-artist">Quevedo y La Pantera</span>
+                    <span class="track-mood mood-energy">Motivado</span>
+                    <span class="track-explore">↗</span>
+                </a>
+
+                <a class="catalog-track" href="motivado.html">
+                    <span class="track-number">11</span>
+                    <div class="track-main">
+                        <img src="img/romeo-y-julieta.jpg" alt="Portada de Romeo y Julieta">
+                        <div><strong>Romeo y Julieta</strong><small>DON KBRN · 2025</small></div>
+                    </div>
+                    <span class="track-artist">Eladio Carrión</span>
+                    <span class="track-mood mood-energy">Motivado</span>
+                    <span class="track-explore">↗</span>
+                </a>
+
+                <a class="catalog-track" href="motivado.html">
+                    <span class="track-number">12</span>
+                    <div class="track-main">
+                        <img src="img/erotika.jpg" alt="Portada de EROTIKA">
+                        <div><strong>EROTIKA</strong><small>Sencillo · 2025</small></div>
+                    </div>
+                    <span class="track-artist">Nathy Peluso</span>
+                    <span class="track-mood mood-energy">Motivado</span>
+                    <span class="track-explore">↗</span>
+                </a>
+
+                <a class="catalog-track" href="enamorado.html">
+                    <span class="track-number">13</span>
+                    <div class="track-main">
+                        <img src="img/te-regalo.jpg" alt="Portada de Te Regalo">
+                        <div><strong>Te Regalo</strong><small>nostalgia EP · 2024</small></div>
+                    </div>
+                    <span class="track-artist">Rels B</span>
+                    <span class="track-mood mood-love">Enamorado</span>
+                    <span class="track-explore">↗</span>
+                </a>
+
+                <a class="catalog-track" href="enamorado.html">
+                    <span class="track-number">14</span>
+                    <div class="track-main">
+                        <img src="img/still-loving-you.jpg" alt="Portada de Still Loving You">
+                        <div><strong>Still Loving You</strong><small>Love at First Sting · 1984</small></div>
+                    </div>
+                    <span class="track-artist">Scorpions</span>
+                    <span class="track-mood mood-love">Enamorado</span>
+                    <span class="track-explore">↗</span>
+                </a>
+
+                <a class="catalog-track" href="enamorado.html">
+                    <span class="track-number">15</span>
+                    <div class="track-main">
+                        <img src="img/lady-madrid.jpg" alt="Portada de Lady Madrid">
+                        <div><strong>Lady Madrid</strong><small>Aviones · 2009</small></div>
+                    </div>
+                    <span class="track-artist">Pereza</span>
+                    <span class="track-mood mood-love">Enamorado</span>
+                    <span class="track-explore">↗</span>
+                </a>
+
+                <a class="catalog-track" href="estresado.html">
+                    <span class="track-number">16</span>
+                    <div class="track-main">
+                        <img src="img/calmate.jpg" alt="Portada de Cálmate">
+                        <div><strong>Cálmate</strong><small>Cálmate · 2017</small></div>
+                    </div>
+                    <span class="track-artist">Kaze y DJ Figu</span>
+                    <span class="track-mood mood-stress">Estresado</span>
+                    <span class="track-explore">↗</span>
+                </a>
+
+                <a class="catalog-track" href="estresado.html">
+                    <span class="track-number">17</span>
+                    <div class="track-main">
+                        <img src="img/what-you-wont-do-for-love.jpg" alt="Portada de What You Won't Do for Love">
+                        <div><strong>What You Won't Do for Love</strong><small>Bobby Caldwell · 1978</small></div>
+                    </div>
+                    <span class="track-artist">Bobby Caldwell</span>
+                    <span class="track-mood mood-stress">Estresado</span>
+                    <span class="track-explore">↗</span>
+                </a>
+
+                <a class="catalog-track" href="estresado.html">
+                    <span class="track-number">18</span>
+                    <div class="track-main">
+                        <img src="img/loving-you.jpg" alt="Portada de Loving You">
+                        <div><strong>Loving You</strong><small>XSCAPE · 2014</small></div>
+                    </div>
+                    <span class="track-artist">Michael Jackson</span>
+                    <span class="track-mood mood-stress">Estresado</span>
+                    <span class="track-explore">↗</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="catalog-bottom">
+            <span class="section-kicker">ENCUENTRA TU SONIDO</span>
+            <h2>La música entiende<br><span>lo que sientes.</span></h2>
+            <p>Sea cual sea tu estado de ánimo, hay una canción esperándote.</p>
+            <a href="index.html">Volver al inicio <span>↗</span></a>
+        </section>
+
     </main>
+
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <span class="brand-mark">A</span>
+            <span class="brand-name">ACORDE</span>
+        </div>
+        <p>© 2026 ACORDE. Cada emoción tiene su banda sonora.</p>
+        <a href="nosotros.html">Conoce el proyecto ↗</a>
+    </footer>
 
 </body>
 </html>
