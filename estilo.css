@@ -1,9 +1,20 @@
+
+/* =====================================
+   ESTILOS GENERALES
+===================================== */
+
 body {
-    background-color: #faf9fc;
+    background-color: #FAF9FC;
     color: #17151C;
     font-family: Arial, sans-serif;
     margin: 0;
 }
+
+
+/* =====================================
+   CABECERA Y NAVEGACIÓN
+===================================== */
+
 header {
     background-color: #FFFFFF;
     padding: 20px 8%;
@@ -11,75 +22,105 @@ header {
     justify-content: space-between;
     align-items: center;
 }
+
 .identidad h1 {
     font-size: 28px;
     margin: 0;
     letter-spacing: 2px;
 }
+
 .identidad p {
     font-size: 13px;
     color: #777481;
     margin: 3px 0 0;
 }
+
 nav {
     display: flex;
     justify-content: center;
     gap: 28px;
 }
+
 nav a {
-    color: #34313b;
+    color: #34313B;
     text-decoration: none;
     font-size: 15px;
-    transition: color 0,3s;
+    transition: color 0.3s;
 }
+
 nav a:hover {
-    color: #7138d8;
+    color: #7138D8;
 }
+
+
+/* =====================================
+   HERO
+===================================== */
+
 .hero {
     padding: 80px 9%;
-    background-color: #f3edfc;
+    background-color: #F3EDFC;
 }
+
 .hero h2 {
     font-size: 58px;
     color: #17151C;
     margin-bottom: 20px;
 }
+
 .hero p {
     font-size: 19px;
     color: #777481;
     margin-bottom: 25px;
 }
+
+
+/* =====================================
+   BOTONES
+===================================== */
+
 .boton {
     display: inline-block;
-    background-color: #7138d8;
-    color:#FFFFFF;
+    background-color: #7138D8;
+    color: #FFFFFF;
     text-decoration: none;
     padding: 14px 28px;
     border-radius: 30px;
     font-size: 16px;
     transition: background-color 0.3s;
 }
+
 .boton:hover {
-    background-color: #5725b5;
+    background-color: #5725B5;
 }
+
+
+/* =====================================
+   TARJETAS DE EMOCIONES
+===================================== */
+
 .seccion-emociones {
     padding: 60px 9%;
 }
+
 .seccion-emociones h2 {
     font-size: 32px;
     text-align: center;
     margin-bottom: 10px;
 }
+
 .seccion-emociones > p {
     color: #777481;
     text-align: center;
     margin-bottom: 35px;
 }
+
 .rejilla-emociones {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
 }
+
 .tarjeta-emocion {
     background-color: #FFFFFF;
     padding: 25px;
@@ -87,6 +128,7 @@ nav a:hover {
     border-radius: 16px;
     transition: transform 0.3s;
 }
+
 .tarjeta-emocion h3 {
     font-size: 22px;
     color: #17151C;
@@ -97,28 +139,39 @@ nav a:hover {
     font-size: 15px;
     color: #777481;
 }
+
 .tarjeta-emocion:hover {
     transform: translateY(-5px);
-    border-color: #d8c8f0;
+    border-color: #D8C8F0;
     box-shadow: 0 8px 25px rgba(113, 56, 216, 0.08);
 }
+
 .enlace-tarjeta {
     flex: 0 1 30%;
     text-decoration: none;
     color: inherit;
 }
+
+
+/* =====================================
+   TARJETAS DE CANCIONES
+===================================== */
+
 .seccion-canciones {
     padding: 60px 9%;
 }
+
 .seccion-canciones h2 {
     font-size: 32px;
     margin-bottom: 30px;
 }
+
 .rejilla-canciones {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
 }
+
 .tarjeta-cancion {
     background-color: #FFFFFF;
     padding: 25px;
@@ -127,36 +180,161 @@ nav a:hover {
     flex: 1 1 250px;
     transition: transform 0.3s;
 }
+
 .tarjeta-cancion:hover {
     transform: translateY(-5px);
-    border-color: #d8c8f0;
+    border-color: #D8C8F0;
     box-shadow: 0 10px 30px rgba(113, 56, 216, 0.08);
 }
+
 .tarjeta-cancion h3 {
     font-size: 20px;
     margin-bottom: 8px;
 }
-.tarjeta-cancion p{
+
+.tarjeta-cancion p {
     color: #777481;
     margin-bottom: 18px;
 }
+
 .tarjeta-cancion a {
-    color: #7138d8;
+    color: #7138D8;
     text-decoration: none;
     font-size: 14px;
 }
+
 .tarjeta-cancion a:hover {
     text-decoration: underline;
 }
+
 .tarjeta-cancion img {
     width: 100%;
     height: auto;
     border-radius: 12px;
     margin-bottom: 18px;
 }
+
 .tarjeta-cancion .album {
     font-size: 13px;
     color: #9994A3;
     margin-top: -10px;
     margin-bottom: 20px;
+}
+
+
+/* =====================================
+   BIBLIOTECA MUSICAL
+===================================== */
+
+.biblioteca {
+    padding: 55px 9%;
+}
+
+.biblioteca h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.biblioteca > p {
+    color: #777481;
+    margin-bottom: 35px;
+}
+
+
+/* TABLA */
+
+.tabla-musical {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.tabla-musical th {
+    padding: 18px 20px;
+    text-align: left;
+    color: #777481;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: normal;
+    border-bottom: 1px solid #E9E5EF;
+}
+
+.tabla-musical td {
+    padding: 12px 20px;
+    border-bottom: 1px solid #F0EDF4;
+    font-size: 14px;
+}
+
+.tabla-musical tbody tr {
+    transition: background-color 0.3s;
+}
+
+.tabla-musical tbody tr:hover {
+    background-color: #FAF8FE;
+}
+
+.tabla-musical tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* PORTADAS PEQUEÑAS */
+
+.portada-tabla {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+
+/* ETIQUETAS DE EMOCIONES */
+
+.etiqueta-emocion {
+    display: inline-block;
+    background-color: #F1EAFB;
+    color: #7138D8;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+
+/* ENLACES DE LA TABLA */
+
+.tabla-musical a {
+    color: #7138D8;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.tabla-musical a:hover {
+    text-decoration: underline;
+}
+
+.seccion-nosotros {
+    padding: 60px 9%;
+    max-width: 1000px;
+}
+
+.seccion-nosotros h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    margin-top: 35px;
+}
+
+.seccion-nosotros h2:first-child {
+    margin-top: 0;
+}
+
+.seccion-nosotros p {
+    color: #777481;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
 }
