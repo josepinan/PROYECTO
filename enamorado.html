@@ -1,60 +1,72 @@
+
 <!DOCTYPE html>
 <html lang="es">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="estilo.css">
-        <title>ACORDE - Enamorado</title>
-    </head>
-    <body>
-        <header>
-            <div class="identidad">
-                <h1>ACORDE</h1>
-                <p>Cada emoción tiene su banda sonora</p>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#09090D">
+    <link rel="stylesheet" href="estilo.css">
+    <title>ACORDE — Enamorado</title>
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="brand">
+            <span class="brand-mark">A</span>
+            <span class="brand-name">ACORDE<span>.</span></span>
+        </a>
+        <nav class="main-nav">
+            <a href="index.html">Inicio</a>
+            <a href="descubrir.html">Descubrir</a>
+            <a href="nosotros.html">Nosotros</a>
+        </nav>
+        <a href="descubrir.html" class="header-cta">Explorar música <span>↗</span></a>
+    </header>
+
+    <main>
+        <section class="hero emotion-hero love-hero">
+            <span class="section-kicker">05 / CONEXIÓN ESPECIAL</span>
+            <h2>Cuando alguien<br><span>lo cambia todo.</span></h2>
+            <p>Hay personas que hacen que todo tenga más sentido. Canciones para dedicar, recordar momentos especiales y ponerle música a eso que sientes.</p>
+            <span class="hero-mood">MOOD: ENAMORADO ♡</span>
+        </section>
+
+        <section class="seccion-canciones">
+            <span class="section-kicker">TU SELECCIÓN MUSICAL</span>
+            <h2>Love in every note.</h2>
+            <div class="rejilla-canciones">
+                <article class="tarjeta-cancion">
+                    <img src="img/te-regalo.jpg" alt="Portada de Te Regalo">
+                    <h3>Te Regalo</h3>
+                    <p>Rels B</p>
+                    <p class="album">nostalgia EP · 2024</p>
+                    <a href="https://open.spotify.com/search/Te%20Regalo%20Rels%20B" target="_blank" rel="noopener noreferrer">Escuchar en Spotify ↗</a>
+                </article>
+
+                <article class="tarjeta-cancion">
+                    <img src="img/still-loving-you.jpg" alt="Portada de Still Loving You">
+                    <h3>Still Loving You</h3>
+                    <p>Scorpions</p>
+                    <p class="album">Love at First Sting · 1984</p>
+                    <a href="https://open.spotify.com/search/Still%20Loving%20You%20Scorpions" target="_blank" rel="noopener noreferrer">Escuchar en Spotify ↗</a>
+                </article>
+
+                <article class="tarjeta-cancion">
+                    <img src="img/lady-madrid.jpg" alt="Portada de Lady Madrid">
+                    <h3>Lady Madrid</h3>
+                    <p>Pereza</p>
+                    <p class="album">Aviones · 2009</p>
+                    <a href="https://open.spotify.com/search/Lady%20Madrid%20Pereza" target="_blank" rel="noopener noreferrer">Escuchar en Spotify ↗</a>
+                </article>
             </div>
-            <nav>
-                <a href="index.html">Inicio</a>
-                <a href="descubrir.html">Descubrir</a>
-                <a href="nosotros.html">Nosotros</a>
-            </nav>
-        </header>
-        <main>
-                <section class="hero">
-                    <h2>Cuando estás enamorado</h2>
-                    <p>Hay personas que hacen que todo tenga más sentido.
-                        Encuentra canciones para dedicar, recordar momentos especiales y ponerle música a eso que sientes.
-                    </p>
-                </section>
-                <section class="seccion-canciones">
-                    <h2>Tu elección musical</h2>
-                    <div class="rejilla-canciones">
+        </section>
+    </main>
 
-                        <article class="tarjeta-cancion">
-                            <img src="img/te-regalo.jpg" alt="Portada de Te Regalo">
-                            <h3>Te Regalo</h3>
-                            <p>Rels B</p>
-                            <p class="album">nostalgia EP · 2024</p>
-                            <a href="https://open.spotify.com/search/Te%20Regalo%20Rels%20B" target="_blank">Escuchar en Spotify</a>
-                        </article>
+    <footer class="site-footer">
+        <a href="index.html" class="footer-brand">ACORDE<span>.</span></a>
+        <p>Cada emoción tiene su banda sonora.</p>
+        <span>© 2026 ACORDE</span>
+    </footer>
 
-                        <article class="tarjeta-cancion">
-                            <img src="img/still-loving-you.jpg" alt="Portada de Still Loving You">
-                            <h3>Still Loving You</h3>
-                            <p>Scorpions</p>
-                            <p class="album">Love at First Sting · 1984</p>
-                            <a href="https://open.spotify.com/search/Still%20Loving%20You%20Scorpions" target="_blank">Escuchar en Spotify</a>
-                        </article>
-
-                       <article class="tarjeta-cancion">
-                            <img src="img/lady-madrid.jpg" alt="Portada de Lady Madrid">
-                            <h3>Lady Madrid</h3>
-                            <p>Pereza</p>
-                            <p class="album">Aviones · 2009</p>
-                            <a href="https://open.spotify.com/search/Lady%20Madrid%20Pereza" target="_blank">Escuchar en Spotify</a>
-                        </article>
-
-                    </div>
-                </section>
-        </main>
-    </body>
+</body>
 </html>

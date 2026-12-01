@@ -1,331 +1,834 @@
 
-/* =====================================
-   ESTILOS GENERALES
-===================================== */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+    --background: #09090D;
+    --surface: #121119;
+    --surface-light: #1B1924;
+    --purple: #9333EA;
+    --purple-light: #C084FC;
+    --text: #F7F5FA;
+    --muted: #9691A3;
+    --border: rgba(255,255,255,0.09);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
 
 body {
-    background-color: #FAF9FC;
-    color: #17151C;
-    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    font-family: 'DM Sans', Arial, sans-serif;
     margin: 0;
 }
 
-
-/* =====================================
-   CABECERA Y NAVEGACIÓN
-===================================== */
-
-header {
-    background-color: #FFFFFF;
-    padding: 20px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.identidad h1 {
-    font-size: 28px;
-    margin: 0;
-    letter-spacing: 2px;
-}
-
-.identidad p {
-    font-size: 13px;
-    color: #777481;
-    margin: 3px 0 0;
-}
-
-nav {
-    display: flex;
-    justify-content: center;
-    gap: 28px;
-}
-
-nav a {
-    color: #34313B;
-    text-decoration: none;
-    font-size: 15px;
-    transition: color 0.3s;
-}
-
-nav a:hover {
-    color: #7138D8;
-}
-
-
-/* =====================================
-   HERO
-===================================== */
-
-.hero {
-    padding: 80px 9%;
-    background-color: #F3EDFC;
-}
-
-.hero h2 {
-    font-size: 58px;
-    color: #17151C;
-    margin-bottom: 20px;
-}
-
-.hero p {
-    font-size: 19px;
-    color: #777481;
-    margin-bottom: 25px;
-}
-
-
-/* =====================================
-   BOTONES
-===================================== */
-
-.boton {
-    display: inline-block;
-    background-color: #7138D8;
-    color: #FFFFFF;
-    text-decoration: none;
-    padding: 14px 28px;
-    border-radius: 30px;
-    font-size: 16px;
-    transition: background-color 0.3s;
-}
-
-.boton:hover {
-    background-color: #5725B5;
-}
-
-
-/* =====================================
-   TARJETAS DE EMOCIONES
-===================================== */
-
-.seccion-emociones {
-    padding: 60px 9%;
-}
-
-.seccion-emociones h2 {
-    font-size: 32px;
-    text-align: center;
-    margin-bottom: 10px;
-}
-
-.seccion-emociones > p {
-    color: #777481;
-    text-align: center;
-    margin-bottom: 35px;
-}
-
-.rejilla-emociones {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-}
-
-.tarjeta-emocion {
-    background-color: #FFFFFF;
-    padding: 25px;
-    border: 1px solid #E9E5EF;
-    border-radius: 16px;
-    transition: transform 0.3s;
-}
-
-.tarjeta-emocion h3 {
-    font-size: 22px;
-    color: #17151C;
-    margin-bottom: 8px;
-}
-
-.tarjeta-emocion p {
-    font-size: 15px;
-    color: #777481;
-}
-
-.tarjeta-emocion:hover {
-    transform: translateY(-5px);
-    border-color: #D8C8F0;
-    box-shadow: 0 8px 25px rgba(113, 56, 216, 0.08);
-}
-
-.enlace-tarjeta {
-    flex: 0 1 30%;
-    text-decoration: none;
+a {
     color: inherit;
 }
 
-
-/* =====================================
-   TARJETAS DE CANCIONES
-===================================== */
-
-.seccion-canciones {
-    padding: 60px 9%;
-}
-
-.seccion-canciones h2 {
-    font-size: 32px;
-    margin-bottom: 30px;
-}
-
-.rejilla-canciones {
+.site-header {
+    height: 86px;
+    padding: 0 8%;
     display: flex;
-    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(9,9,13,0.88);
+    border-bottom: 1px solid var(--border);
+    position: relative;
+    z-index: 10;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.brand-mark {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: linear-gradient(135deg,#A855F7,#6D28D9);
+    color: white;
+    font-family: 'Space Grotesk',sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    box-shadow: 0 0 25px rgba(147,51,234,0.35);
+}
+
+.brand-name,
+.footer-brand {
+    font-family: 'Space Grotesk',sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.brand-name span,
+.footer-brand span {
+    color: var(--purple-light);
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.main-nav a {
+    color: var(--muted);
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: white;
+}
+
+.header-cta {
+    color: white;
+    text-decoration: none;
+    border: 1px solid rgba(192,132,252,0.4);
+    padding: 12px 19px;
+    border-radius: 30px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.header-cta:hover {
+    background: var(--purple);
+    border-color: var(--purple);
+    box-shadow: 0 0 25px rgba(147,51,234,0.3);
+}
+
+.header-cta span,
+.button-primary span {
+    margin-left: 12px;
+}
+
+.hero-home {
+    min-height: 650px;
+    padding: 100px 10% 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 75% 45%,rgba(107,33,168,0.17),transparent 40%),
+        linear-gradient(115deg,#09090D 40%,#100B19 100%);
+}
+
+.hero-glow {
+    position: absolute;
+    width: 550px;
+    height: 550px;
+    border-radius: 50%;
+    background: rgba(126,34,206,0.12);
+    filter: blur(130px);
+    right: 7%;
+    top: 10%;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.eyebrow,
+.section-kicker {
+    color: var(--purple-light);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 28px;
+}
+
+.live-dot {
+    width: 8px;
+    height: 8px;
+    background: #B76BFF;
+    border-radius: 50%;
+    box-shadow: 0 0 14px #A855F7;
+}
+
+.hero-home h1 {
+    font-family: 'Space Grotesk',sans-serif;
+    font-size: clamp(52px,6.2vw,88px);
+    line-height: 0.99;
+    letter-spacing: -5px;
+    margin: 0;
+    font-weight: 700;
+}
+
+.hero-home h1 span {
+    background: linear-gradient(90deg,#C084FC,#9333EA,#E0B4FF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-description {
+    max-width: 470px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 28px 0;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.button-primary,
+.button-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 23px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button-primary {
+    color: white;
+    background: linear-gradient(110deg,#9333EA,#6D28D9);
+    box-shadow: 0 8px 30px rgba(147,51,234,0.22);
+}
+
+.button-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(147,51,234,0.4);
+}
+
+.button-secondary {
+    color: #E8E3EF;
+    border: 1px solid var(--border);
+}
+
+.button-secondary:hover {
+    background: rgba(255,255,255,0.07);
+    border-color: rgba(192,132,252,0.4);
+}
+
+.hero-note {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #777183;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    margin-top: 55px;
+}
+
+.note-line {
+    width: 35px;
+    height: 1px;
+    background: var(--purple);
+}
+
+.hero-art {
+    width: 410px;
+    height: 410px;
+    position: relative;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    margin-right: 3%;
+}
+
+.art-orbit {
+    position: absolute;
+    border: 1px solid rgba(192,132,252,0.22);
+    border-radius: 50%;
+}
+
+.orbit-one {
+    width: 340px;
+    height: 340px;
+    animation: rotate-orbit 24s linear infinite;
+}
+
+.orbit-two {
+    width: 410px;
+    height: 410px;
+    border-style: dashed;
+    opacity: 0.6;
+    animation: rotate-orbit 38s linear infinite reverse;
+}
+
+.art-core {
+    width: 225px;
+    height: 225px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: radial-gradient(circle at 35% 30%,#D8B4FE,#9333EA 48%,#3B0764 100%);
+    box-shadow: 0 0 70px rgba(147,51,234,0.42),inset 0 0 35px rgba(255,255,255,0.2);
+    animation: core-float 5s ease-in-out infinite;
+}
+
+.core-inner {
+    width: 175px;
+    height: 175px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.3);
+    display: grid;
+    place-items: center;
+    font-family: 'Space Grotesk',sans-serif;
+    font-size: 105px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.9);
+    text-shadow: 0 5px 35px rgba(0,0,0,0.3);
+}
+
+.floating-card {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 17px;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 12px;
+    background: rgba(24,18,33,0.8);
+    backdrop-filter: blur(15px);
+    color: #E8DDF5;
+    font-size: 11px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.3);
+}
+
+.card-top {
+    top: 35px;
+    right: -5px;
+}
+
+.card-bottom {
+    bottom: 45px;
+    left: -20px;
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.floating-icon {
+    color: var(--purple-light);
+    font-size: 21px;
+}
+
+.equalizer {
+    height: 20px;
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.equalizer i {
+    width: 3px;
+    border-radius: 5px;
+    background: var(--purple-light);
+}
+
+.equalizer i:nth-child(1),
+.equalizer i:nth-child(5) {
+    height: 8px;
+}
+
+.equalizer i:nth-child(2),
+.equalizer i:nth-child(4) {
+    height: 15px;
+}
+
+.equalizer i:nth-child(3) {
+    height: 20px;
+}
+
+.art-caption {
+    position: absolute;
+    right: -45px;
+    bottom: 105px;
+    font-family: 'Space Grotesk',sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 3px;
+    color: rgba(255,255,255,0.22);
+}
+
+.emotion-section {
+    padding: 100px 10%;
+    background: #0D0C12;
+}
+
+.section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-family: 'Space Grotesk',sans-serif;
+    font-size: 43px;
+    letter-spacing: -2px;
+    margin: 12px 0;
+}
+
+.section-heading h2 span {
+    color: var(--purple-light);
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0;
+}
+
+.section-index {
+    color: #777183;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.emotion-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 17px;
+}
+
+.emotion-card {
+    min-height: 245px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    text-decoration: none;
+    background: linear-gradient(145deg,#191522,#111017);
+    transition: transform 0.35s,border-color 0.35s,box-shadow 0.35s;
+}
+
+.emotion-card::before {
+    content: "";
+    position: absolute;
+    width: 190px;
+    height: 190px;
+    right: -55px;
+    top: -65px;
+    border-radius: 50%;
+    background: var(--emotion-color);
+    filter: blur(75px);
+    opacity: 0.25;
+    transition: opacity 0.35s,transform 0.35s;
+}
+
+.emotion-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(192,132,252,0.4);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+}
+
+.emotion-card:hover::before {
+    opacity: 0.55;
+    transform: scale(1.3);
+}
+
+.emotion-number {
+    color: #777183;
+    font-size: 10px;
+    letter-spacing: 2px;
+    position: relative;
+    z-index: 1;
+}
+
+.emotion-symbol {
+    position: absolute;
+    top: 27px;
+    right: 28px;
+    font-size: 44px;
+    color: var(--emotion-color);
+    opacity: 0.8;
+    transition: transform 0.4s;
+}
+
+.emotion-card:hover .emotion-symbol {
+    transform: rotate(15deg) scale(1.15);
+}
+
+.emotion-info {
+    position: relative;
+    z-index: 1;
+}
+
+.emotion-label {
+    color: var(--emotion-color);
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+.emotion-info h3 {
+    font-family: 'Space Grotesk',sans-serif;
+    font-size: 31px;
+    margin: 8px 0;
+}
+
+.emotion-info p {
+    color: var(--muted);
+    font-size: 12px;
+    margin: 0;
+}
+
+.emotion-arrow {
+    position: absolute;
+    bottom: 27px;
+    right: 27px;
+    color: #B9B2C4;
+    font-size: 19px;
+    transition: transform 0.3s,color 0.3s;
+}
+
+.emotion-card:hover .emotion-arrow {
+    color: white;
+    transform: translate(4px,-4px);
+}
+
+.emotion-happy {
+    --emotion-color: #F5C45E;
+}
+
+.emotion-sad {
+    --emotion-color: #78A9E8;
+}
+
+.emotion-calm {
+    --emotion-color: #69D5BB;
+}
+
+.emotion-energy {
+    --emotion-color: #C084FC;
+}
+
+.emotion-love {
+    --emotion-color: #F08BB8;
+}
+
+.emotion-stress {
+    --emotion-color: #A99BEF;
+}
+
+.discovery-banner {
+    position: relative;
+    overflow: hidden;
+    margin: 80px 10%;
+    padding: 65px;
+    border: 1px solid rgba(192,132,252,0.2);
+    border-radius: 20px;
+    background: linear-gradient(110deg,#1B1028,#120F1A 65%,#211032);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.banner-glow {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    right: 20%;
+    top: -180px;
+    background: #9333EA;
+    filter: blur(130px);
+    opacity: 0.35;
+}
+
+.discovery-banner > div,
+.discovery-banner > a {
+    position: relative;
+    z-index: 1;
+}
+
+.discovery-banner h2 {
+    font-family: 'Space Grotesk',sans-serif;
+    font-size: 39px;
+    letter-spacing: -1.5px;
+    line-height: 1.15;
+    margin: 15px 0;
+}
+
+.discovery-banner h2 span {
+    color: var(--purple-light);
+}
+
+.discovery-banner p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.site-footer {
+    padding: 35px 10%;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     gap: 20px;
 }
 
-.tarjeta-cancion {
-    background-color: #FFFFFF;
-    padding: 25px;
-    border: 1px solid #E9E5EF;
-    border-radius: 16px;
-    flex: 1 1 250px;
-    transition: transform 0.3s;
+.footer-brand {
+    font-size: 19px;
 }
 
-.tarjeta-cancion:hover {
-    transform: translateY(-5px);
-    border-color: #D8C8F0;
-    box-shadow: 0 10px 30px rgba(113, 56, 216, 0.08);
+.site-footer p,
+.site-footer > span {
+    color: var(--muted);
+    font-size: 11px;
 }
 
-.tarjeta-cancion h3 {
-    font-size: 20px;
-    margin-bottom: 8px;
+.site-footer > span {
+    letter-spacing: 1px;
 }
 
-.tarjeta-cancion p {
-    color: #777481;
-    margin-bottom: 18px;
+.hero {
+    padding: 100px 10%;
+    background:
+        radial-gradient(ellipse at 80% 30%,rgba(147,51,234,0.2),transparent 45%),
+        linear-gradient(120deg,#111019,#0B0A10);
+    border-bottom: 1px solid var(--border);
 }
 
-.tarjeta-cancion a {
-    color: #7138D8;
+.hero h2 {
+    font-family: 'Space Grotesk',sans-serif;
+    font-size: clamp(42px,5vw,68px);
+    line-height: 1.05;
+    letter-spacing: -3px;
+    max-width: 850px;
+    margin: 0 0 22px;
+}
+
+.hero p {
+    max-width: 650px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.boton {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 25px;
+    border-radius: 9px;
+    background: linear-gradient(110deg,#9333EA,#6D28D9);
+    color: white;
     text-decoration: none;
     font-size: 14px;
+    transition: 0.3s;
 }
 
-.tarjeta-cancion a:hover {
-    text-decoration: underline;
+.boton:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(147,51,234,0.3);
+}
+
+.seccion-emociones,
+.seccion-canciones,
+.biblioteca,
+.seccion-nosotros {
+    padding: 75px 10%;
+}
+
+.seccion-emociones h2,
+.seccion-canciones h2,
+.biblioteca h2,
+.seccion-nosotros h2 {
+    font-family: 'Space Grotesk',sans-serif;
+    font-size: 34px;
+    letter-spacing: -1px;
+}
+
+.seccion-emociones > p,
+.biblioteca > p {
+    color: var(--muted);
+    margin-bottom: 35px;
+}
+
+.rejilla-emociones,
+.rejilla-canciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.enlace-tarjeta {
+    flex: 1 1 28%;
+    color: inherit;
+    text-decoration: none;
+}
+
+.tarjeta-emocion,
+.tarjeta-cancion {
+    height: 100%;
+    padding: 23px;
+    background: linear-gradient(145deg,#191722,#111017);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    transition: 0.35s;
+}
+
+.tarjeta-emocion:hover,
+.tarjeta-cancion:hover {
+    transform: translateY(-6px);
+    border-color: rgba(192,132,252,0.4);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3),0 0 25px rgba(147,51,234,0.08);
+}
+
+.tarjeta-emocion h3,
+.tarjeta-cancion h3 {
+    font-family: 'Space Grotesk',sans-serif;
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.tarjeta-emocion p,
+.tarjeta-cancion p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.tarjeta-cancion {
+    flex: 1 1 250px;
 }
 
 .tarjeta-cancion img {
     width: 100%;
     height: auto;
-    border-radius: 12px;
+    display: block;
+    border-radius: 10px;
     margin-bottom: 18px;
 }
 
 .tarjeta-cancion .album {
-    font-size: 13px;
-    color: #9994A3;
-    margin-top: -10px;
-    margin-bottom: 20px;
+    color: #A99CB8;
+    font-size: 12px;
+    margin-top: -8px;
+    margin-bottom: 17px;
 }
 
+.tarjeta-cancion a {
+    display: inline-block;
+    color: var(--purple-light);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-top: 5px;
+}
 
-/* =====================================
-   BIBLIOTECA MUSICAL
-===================================== */
-
-.biblioteca {
-    padding: 55px 9%;
+.tarjeta-cancion a:hover {
+    color: white;
 }
 
 .biblioteca h2 {
-    font-size: 36px;
-    margin-bottom: 10px;
+    font-size: 42px;
 }
-
-.biblioteca > p {
-    color: #777481;
-    margin-bottom: 35px;
-}
-
-
-/* TABLA */
 
 .tabla-musical {
     width: 100%;
     border-collapse: collapse;
-    background-color: #FFFFFF;
-    border-radius: 16px;
+    background: #111017;
+    border: 1px solid var(--border);
+    border-radius: 14px;
     overflow: hidden;
 }
 
 .tabla-musical th {
-    padding: 18px 20px;
+    padding: 18px;
     text-align: left;
-    color: #777481;
-    font-size: 12px;
+    color: #A69DB2;
+    font-size: 10px;
     text-transform: uppercase;
-    letter-spacing: 1px;
-    font-weight: normal;
-    border-bottom: 1px solid #E9E5EF;
+    letter-spacing: 1.5px;
+    border-bottom: 1px solid var(--border);
 }
 
 .tabla-musical td {
-    padding: 12px 20px;
-    border-bottom: 1px solid #F0EDF4;
-    font-size: 14px;
+    padding: 12px 18px;
+    color: #DCD7E5;
+    font-size: 13px;
+    border-bottom: 1px solid rgba(255,255,255,0.055);
 }
 
 .tabla-musical tbody tr {
-    transition: background-color 0.3s;
+    transition: background 0.25s;
 }
 
 .tabla-musical tbody tr:hover {
-    background-color: #FAF8FE;
+    background: rgba(147,51,234,0.09);
 }
 
 .tabla-musical tbody tr:last-child td {
     border-bottom: none;
 }
 
-
-/* PORTADAS PEQUEÑAS */
-
 .portada-tabla {
-    width: 48px;
-    height: 48px;
-    object-fit: cover;
-    border-radius: 8px;
+    width: 46px;
+    height: 46px;
     display: block;
+    object-fit: cover;
+    border-radius: 7px;
 }
-
-
-/* ETIQUETAS DE EMOCIONES */
 
 .etiqueta-emocion {
     display: inline-block;
-    background-color: #F1EAFB;
-    color: #7138D8;
-    padding: 6px 12px;
+    padding: 6px 11px;
     border-radius: 20px;
-    font-size: 12px;
+    background: rgba(147,51,234,0.15);
+    color: #D8B4FE;
+    font-size: 11px;
 }
 
-
-/* ENLACES DE LA TABLA */
-
 .tabla-musical a {
-    color: #7138D8;
+    color: var(--purple-light);
     text-decoration: none;
-    font-size: 13px;
-    font-weight: bold;
+    font-size: 12px;
+    font-weight: 700;
 }
 
 .tabla-musical a:hover {
-    text-decoration: underline;
+    color: white;
 }
 
 .seccion-nosotros {
-    padding: 60px 9%;
-    max-width: 1000px;
+    max-width: 1100px;
 }
 
 .seccion-nosotros h2 {
-    font-size: 28px;
-    margin-bottom: 15px;
-    margin-top: 35px;
+    margin-top: 40px;
 }
 
 .seccion-nosotros h2:first-child {
@@ -333,8 +836,218 @@ nav a:hover {
 }
 
 .seccion-nosotros p {
-    color: #777481;
-    font-size: 16px;
-    line-height: 1.8;
-    margin-bottom: 25px;
+    max-width: 850px;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+@keyframes rotate-orbit {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes core-float {
+    0%,100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@media (max-width: 1000px) {
+    .hero-art {
+        transform: scale(0.8);
+        margin: -20px;
+    }
+
+    .hero-home {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+    .emotion-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .discovery-banner {
+        margin-left: 7%;
+        margin-right: 7%;
+    }
+}
+
+@media (max-width: 700px) {
+    .site-header {
+        height: auto;
+        padding: 20px 6%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .header-cta {
+        font-size: 11px;
+        padding: 10px 12px;
+    }
+
+    .hero-home {
+        padding: 75px 7%;
+        min-height: auto;
+    }
+
+    .hero-home h1 {
+        font-size: 54px;
+        letter-spacing: -3px;
+    }
+
+    .hero-art {
+        display: none;
+    }
+
+    .hero-actions {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .emotion-section {
+        padding: 70px 7%;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 34px;
+    }
+
+    .emotion-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .emotion-card {
+        min-height: 205px;
+    }
+
+    .discovery-banner {
+        margin: 55px 6%;
+        padding: 35px 25px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .discovery-banner h2 {
+        font-size: 31px;
+    }
+
+    .site-footer {
+        padding: 30px 7%;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .hero {
+        padding: 75px 7%;
+    }
+
+    .seccion-emociones,
+    .seccion-canciones,
+    .biblioteca,
+    .seccion-nosotros {
+        padding: 55px 7%;
+    }
+
+    .tabla-musical {
+        font-size: 11px;
+    }
+
+    .tabla-musical th,
+    .tabla-musical td {
+        padding: 10px 8px;
+    }
+
+    .portada-tabla {
+        width: 38px;
+        height: 38px;
+    }
+}
+
+.emotion-hero {
+    min-height: 390px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.emotion-hero::after {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    right: 10%;
+    top: -160px;
+    border-radius: 50%;
+    background: var(--emotion-color);
+    filter: blur(150px);
+    opacity: 0.18;
+    pointer-events: none;
+}
+
+.emotion-hero h2,
+.emotion-hero p,
+.emotion-hero .section-kicker,
+.emotion-hero .hero-mood {
+    position: relative;
+    z-index: 1;
+}
+
+.emotion-hero h2 span {
+    color: var(--emotion-color);
+}
+
+.hero-mood {
+    margin-top: 30px;
+    color: var(--emotion-color);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.happy-hero {
+    --emotion-color: #F5C45E;
+}
+
+.sad-hero {
+    --emotion-color: #78A9E8;
+}
+
+.calm-hero {
+    --emotion-color: #69D5BB;
+}
+
+.energy-hero {
+    --emotion-color: #C084FC;
+}
+
+.love-hero {
+    --emotion-color: #F08BB8;
+}
+
+.stress-hero {
+    --emotion-color: #A99BEF;
 }

@@ -1,60 +1,72 @@
+
 <!DOCTYPE html>
 <html lang="es">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="estilo.css">
-        <title>ACORDE - Motivado</title>
-    </head>
-    <body>
-        <header>
-            <div class="identidad">
-                <h1>ACORDE</h1>
-                <p>Cada emoción tiene su banda sonora</p>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#09090D">
+    <link rel="stylesheet" href="estilo.css">
+    <title>ACORDE — Motivado</title>
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="brand">
+            <span class="brand-mark">A</span>
+            <span class="brand-name">ACORDE<span>.</span></span>
+        </a>
+        <nav class="main-nav">
+            <a href="index.html">Inicio</a>
+            <a href="descubrir.html">Descubrir</a>
+            <a href="nosotros.html">Nosotros</a>
+        </nav>
+        <a href="descubrir.html" class="header-cta">Explorar música <span>↗</span></a>
+    </header>
+
+    <main>
+        <section class="hero emotion-hero energy-hero">
+            <span class="section-kicker">04 / TODO ES POSIBLE</span>
+            <h2>Sin límites.<br><span>Sin excusas.</span></h2>
+            <p>Hay días en los que necesitamos un impulso extra. Encuentra canciones que te llenen de energía, confianza y ganas de comerte el mundo.</p>
+            <span class="hero-mood">MOOD: MOTIVADO ϟ</span>
+        </section>
+
+        <section class="seccion-canciones">
+            <span class="section-kicker">TU SELECCIÓN MUSICAL</span>
+            <h2>Power mode.</h2>
+            <div class="rejilla-canciones">
+                <article class="tarjeta-cancion">
+                    <img src="img/halo.jpg" alt="Portada de Halo">
+                    <h3>Halo</h3>
+                    <p>Quevedo y La Pantera</p>
+                    <p class="album">Buenas Noches · 2024</p>
+                    <a href="https://open.spotify.com/search/Halo%20Quevedo%20La%20Pantera" target="_blank" rel="noopener noreferrer">Escuchar en Spotify ↗</a>
+                </article>
+
+                <article class="tarjeta-cancion">
+                    <img src="img/romeo-y-julieta.jpg" alt="Portada de Romeo y Julieta">
+                    <h3>Romeo y Julieta</h3>
+                    <p>Eladio Carrión</p>
+                    <p class="album">DON KBRN · 2025</p>
+                    <a href="https://open.spotify.com/search/Romeo%20y%20Julieta%20Eladio%20Carrion" target="_blank" rel="noopener noreferrer">Escuchar en Spotify ↗</a>
+                </article>
+
+                <article class="tarjeta-cancion">
+                    <img src="img/erotika.jpg" alt="Portada de EROTIKA">
+                    <h3>EROTIKA</h3>
+                    <p>Nathy Peluso</p>
+                    <p class="album">Sencillo · 2025</p>
+                    <a href="https://open.spotify.com/search/EROTIKA%20Nathy%20Peluso" target="_blank" rel="noopener noreferrer">Escuchar en Spotify ↗</a>
+                </article>
             </div>
-            <nav>
-                <a href="index.html">Inicio</a>
-                <a href="descubrir.html">Descubrir</a>
-                <a href="nosotros.html">Nosotros</a>
-            </nav>
-        </header>
-        <main>
-                <section class="hero">
-                    <h2>Cuando estás motivado</h2>
-                    <p>Hay días en los que necesitamos un impulso extra.
-                        Encuentra canciones que te llenen de energía, confianza y ganas de comerte el mundo.
-                    </p>
-                </section>
-                <section class="seccion-canciones">
-                    <h2>Tu elección musical</h2>
-                    <div class="rejilla-canciones">
+        </section>
+    </main>
 
-                        <article class="tarjeta-cancion">
-                            <img src="img/halo.jpg" alt="Portada de Halo">
-                            <h3>Halo</h3>
-                            <p>Quevedo y La Pantera</p>
-                            <p class="album">Buenas Noches · 2024</p>
-                            <a href="https://open.spotify.com/search/Halo%20Quevedo%20La%20Pantera" target="_blank">Escuchar canción</a>
-                        </article>
+    <footer class="site-footer">
+        <a href="index.html" class="footer-brand">ACORDE<span>.</span></a>
+        <p>Cada emoción tiene su banda sonora.</p>
+        <span>© 2026 ACORDE</span>
+    </footer>
 
-                        <article class="tarjeta-cancion">
-                            <img src="img/romeo-y-julieta.jpg" alt="Portada de Romeo y Julieta">
-                            <h3>Romeo y Julieta</h3>
-                            <p>Eladio Carrión</p>
-                            <p class="album">DON KBRN · 2025</p>
-                            <a href="https://open.spotify.com/search/Romeo%20y%20Julieta%20Eladio%20Carrion" target="_blank">Escuchar canción</a>
-                        </article>
-
-                       <article class="tarjeta-cancion">
-                            <img src="img/erotika.jpg" alt="Portada de EROTIKA">
-                            <h3>EROTIKA</h3>
-                            <p>Nathy Peluso</p>
-                            <p class="album">Sencillo · 2025</p>
-                            <a href="https://open.spotify.com/search/EROTIKA%20Nathy%20Peluso" target="_blank">Escuchar canción</a>
-                        </article>
-
-                    </div>
-                </section>
-        </main>
-    </body>
+</body>
 </html>

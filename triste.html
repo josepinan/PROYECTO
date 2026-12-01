@@ -1,63 +1,72 @@
+
 <!DOCTYPE html>
 <html lang="es">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="estilo.css">
-        <title>ACORDE - Triste</title>
-    </head>
-    <body>
-        <header>
-            <div class="identidad">
-                <h1>ACORDE</h1>
-                <p>Cada emoción tiene su banda sonora</p>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#09090D">
+    <link rel="stylesheet" href="estilo.css">
+    <title>ACORDE — Triste</title>
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="brand">
+            <span class="brand-mark">A</span>
+            <span class="brand-name">ACORDE<span>.</span></span>
+        </a>
+        <nav class="main-nav">
+            <a href="index.html">Inicio</a>
+            <a href="descubrir.html">Descubrir</a>
+            <a href="nosotros.html">Nosotros</a>
+        </nav>
+        <a href="descubrir.html" class="header-cta">Explorar música <span>↗</span></a>
+    </header>
+
+    <main>
+        <section class="hero emotion-hero sad-hero">
+            <span class="section-kicker">02 / SENTIR TAMBIÉN ES VIVIR</span>
+            <h2>A veces<br><span>está bien no estar bien.</span></h2>
+            <p>Hay canciones que entienden lo que las palabras no pueden explicar. Déjate acompañar por melodías que conectan con lo que llevas dentro.</p>
+            <span class="hero-mood">MOOD: TRISTE ◒</span>
+        </section>
+
+        <section class="seccion-canciones">
+            <span class="section-kicker">TU SELECCIÓN MUSICAL</span>
+            <h2>Let it out.</h2>
+            <div class="rejilla-canciones">
+                <article class="tarjeta-cancion">
+                    <img src="img/fabiola.jpg" alt="Portada de Fabiola">
+                    <h3>Fabiola</h3>
+                    <p>Cruzzi</p>
+                    <p class="album">Me Muevo Con Dios · 2023</p>
+                    <a href="https://open.spotify.com/search/Cruzzi%20Fabiola" target="_blank" rel="noopener noreferrer">Escuchar en Spotify ↗</a>
+                </article>
+
+                <article class="tarjeta-cancion">
+                    <img src="img/secuelas.jpg" alt="Portada de Secuelas">
+                    <h3>Secuelas</h3>
+                    <p>Sazza</p>
+                    <p class="album">Sencillo · 2026</p>
+                    <a href="https://open.spotify.com/search/Sazza%20Secuelas" target="_blank" rel="noopener noreferrer">Escuchar en Spotify ↗</a>
+                </article>
+
+                <article class="tarjeta-cancion">
+                    <img src="img/el-polvo-de-los-dias-raros.jpg" alt="Portada de El polvo de los días raros">
+                    <h3>El polvo de los días raros</h3>
+                    <p>Leiva</p>
+                    <p class="album">Gigante · 2025</p>
+                    <a href="https://open.spotify.com/track/1QGPYgUxc7InXTvrTwvH45" target="_blank" rel="noopener noreferrer">Escuchar en Spotify ↗</a>
+                </article>
             </div>
-            <nav>
-                <a href="index.html">Inicio</a>
-                <a href="descubrir.html">Descubrir</a>
-                <a href="nosotros.html">Nosotros</a>
-            </nav>
-        </header>
-        <main>
-                <section class="hero">
-                    <h2>Cuando estás triste</h2>
-                    <p>A veces necesitamos canciones que entiendan lo que sentimos.
-                        Encuentra melodías que te acompañen en esos momentos.
-                    </p>
-                </section>
-                <section class="seccion-canciones">
-                    <h2>Tu elección musical</h2>
-                    <div class="rejilla-canciones">
+        </section>
+    </main>
 
-                        <article class="tarjeta-cancion">
-                            <img src="img/fabiola.jpg" alt="Portada de Fabiola de Cruzzi">
-                            <h3>Fabiola</h3>
-                            <p>Cruzzi</p>
-                            <p class="album">Me Muevo Con Dios · 2023</p>
-                            <a href="https://open.spotify.com/search/Cruzzi%20Fabiola"
-                            target="_blank">Escuchar canción</a>
-                        </article>
+    <footer class="site-footer">
+        <a href="index.html" class="footer-brand">ACORDE<span>.</span></a>
+        <p>Cada emoción tiene su banda sonora.</p>
+        <span>© 2026 ACORDE</span>
+    </footer>
 
-                        <article class="tarjeta-cancion">
-                            <img src="img/secuelas.jpg" alt="Portada de Secuelas">
-                            <h3>Secuelas</h3>
-                            <p>Sazza</p>
-                            <p class="album">Sencillo · 2026</p>
-                            <a href="https://open.spotify.com/search/Sazza%20Secuelas"
-                            target="_blank">Escuchar canción</a>
-                        </article>
-
-                       <article class="tarjeta-cancion">
-                            <img src="img/el-polvo-de-los-dias-raros.jpg" alt="Portada de El polvo de los días raros">
-                            <h3>El polvo de los días raros</h3>
-                            <p>Leiva</p>
-                            <p class="album">Gigante · 2025</p>
-                            <a href="https://open.spotify.com/track/1QGPYgUxc7InXTvrTwvH45"
-                            target="_blank">Escuchar canción</a>
-                        </article>
-
-                    </div>
-                </section>
-        </main>
-    </body>
+</body>
 </html>

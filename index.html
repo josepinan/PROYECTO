@@ -1,74 +1,171 @@
+
 <!DOCTYPE html>
 <html lang="es">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="estilo.css">
-        <title>ACORDE - Encuentra tu banda sonora</title>
-    </head>
-    <body>
-        <header>
-            <div class="identidad">
-                <h1>ACORDE</h1>
-                <p>Cada emoción tiene su banda sonora</p>
-            </div>
-            <nav>
-                <a href="index.html">Inicio</a>
-                <a href="descubrir.html">Descubrir</a>
-                <a href="nosotros.html">Nosotros</a>
-            </nav>
-        </header>
-        <main>
-            <section class="hero">
-                <h2>Encuentra tu banda sonora</h2>
-                <p>Descubre música que conecta con tu estado de ánimo.
-                    Cada emoción tiene una canción esperando por ti.
-                </p>
-                <a class="boton" href="descubrir.html">Descubre tu emoción</a>
-            </section>
-            <section class="seccion-emociones">
-                <h2>Elige cómo te sientes</h2>
-                <p>Encuentra música para cada momento.</p>
-            <div class="rejilla-emociones">
-               <a class="enlace-tarjeta" href="feliz.html">
-                    <article class="tarjeta-emocion">
-                        <h3>Feliz</h3>
-                        <p>Canciones para disfrutar y celebrar</p>
-                    </article>
-                </a>
-                <a class="enlace-tarjeta" href="triste.html">
-                    <article class="tarjeta-emocion">
-                        <h3>Triste</h3>
-                        <p>Canciones que te acompañan</p>
-                    </article>
-                </a>
-                <a class="enlace-tarjeta" href="relajado.html">
-                    <article class="tarjeta-emocion">
-                        <h3>Relajado</h3>
-                        <p>Sonidos para desconectar</p>
-                    </article>
-                </a>
-                <a class="enlace-tarjeta" href="motivado.html">     
-                    <article class="tarjeta-emocion">
-                        <h3>Motivado</h3>
-                        <p>Música para darlo todo</p>
-                    </article>
-                </a>
-                <a class="enlace-tarjeta" href="enamorado.html">
-                    <article class="tarjeta-emocion">
-                        <h3>Enamorado</h3>
-                        <p>Melodías para dedicar</p>
-                    </article>
-                </a>
-                <a class="enlace-tarjeta" href="estresado.html">
-                    <article class="tarjeta-emocion">
-                        <h3>Estresado</h3>
-                        <p>Música para encontrar calma</p>
-                    </article>
-                </a>
-            </div>
-            </section>
-        </main>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#09090D">
+    <meta name="description" content="ACORDE: encuentra música que conecta con tus emociones.">
+    <link rel="stylesheet" href="estilo.css">
+    <title>ACORDE — Feel every frequency</title>
+</head>
+<body>
 
-    </body>
+    <header class="site-header">
+        <a href="index.html" class="brand">
+            <span class="brand-mark">A</span>
+            <span class="brand-name">ACORDE<span>.</span></span>
+        </a>
+
+        <nav class="main-nav">
+            <a href="index.html" class="active">Inicio</a>
+            <a href="descubrir.html">Descubrir</a>
+            <a href="nosotros.html">Nosotros</a>
+        </nav>
+
+        <a href="descubrir.html" class="header-cta">Explorar música <span>↗</span></a>
+    </header>
+
+    <main>
+        <section class="hero-home">
+            <div class="hero-glow"></div>
+            <div class="hero-content">
+                <div class="eyebrow">
+                    <span class="live-dot"></span>
+                    TU UNIVERSO MUSICAL
+                </div>
+
+                <h1>NO ESCUCHES<br>SOLO MÚSICA.<br><span>Siente cada nota.</span></h1>
+
+                <p class="hero-description">
+                    Hay una canción para cada versión de ti.
+                    Encuentra sonidos que conectan con lo que sientes.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#emociones" class="button-primary">Encuentra tu emoción <span>↗</span></a>
+                    <a href="descubrir.html" class="button-secondary">Explorar biblioteca</a>
+                </div>
+
+                <div class="hero-note">
+                    <span class="note-line"></span>
+                    <span>18 CANCIONES · 6 EMOCIONES · UN SOLO UNIVERSO</span>
+                </div>
+            </div>
+
+            <div class="hero-art">
+                <div class="art-orbit orbit-one"></div>
+                <div class="art-orbit orbit-two"></div>
+                <div class="art-core">
+                    <div class="core-inner">A</div>
+                </div>
+                <div class="floating-card card-top">
+                    <span class="floating-icon">♫</span>
+                    <span>Feel the moment</span>
+                </div>
+                <div class="floating-card card-bottom">
+                    <span class="equalizer"><i></i><i></i><i></i><i></i><i></i></span>
+                    <span>YOUR SOUNDTRACK</span>
+                </div>
+                <div class="art-caption">SOUND<br>WITHOUT<br>LIMITS.</div>
+            </div>
+        </section>
+
+        <section class="emotion-section" id="emociones">
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">01 / CONECTA CONTIGO</span>
+                    <h2>¿Qué estás <span>sintiendo?</span></h2>
+                    <p>Tu estado de ánimo marca el ritmo. Nosotros ponemos la banda sonora.</p>
+                </div>
+                <span class="section-index">01 — 06</span>
+            </div>
+
+            <div class="emotion-grid">
+                <a class="emotion-card emotion-happy" href="feliz.html">
+                    <span class="emotion-number">01</span>
+                    <span class="emotion-symbol">✳</span>
+                    <div class="emotion-info">
+                        <span class="emotion-label">ENERGÍA POSITIVA</span>
+                        <h3>Feliz</h3>
+                        <p>Para celebrar cada instante.</p>
+                    </div>
+                    <span class="emotion-arrow">↗</span>
+                </a>
+
+                <a class="emotion-card emotion-sad" href="triste.html">
+                    <span class="emotion-number">02</span>
+                    <span class="emotion-symbol">◒</span>
+                    <div class="emotion-info">
+                        <span class="emotion-label">SENTIR TAMBIÉN ES VIVIR</span>
+                        <h3>Triste</h3>
+                        <p>Para cuando necesitas compañía.</p>
+                    </div>
+                    <span class="emotion-arrow">↗</span>
+                </a>
+
+                <a class="emotion-card emotion-calm" href="relajado.html">
+                    <span class="emotion-number">03</span>
+                    <span class="emotion-symbol">〰</span>
+                    <div class="emotion-info">
+                        <span class="emotion-label">BAJA EL RITMO</span>
+                        <h3>Relajado</h3>
+                        <p>Respira. Desconecta. Disfruta.</p>
+                    </div>
+                    <span class="emotion-arrow">↗</span>
+                </a>
+
+                <a class="emotion-card emotion-energy" href="motivado.html">
+                    <span class="emotion-number">04</span>
+                    <span class="emotion-symbol">ϟ</span>
+                    <div class="emotion-info">
+                        <span class="emotion-label">TODO ES POSIBLE</span>
+                        <h3>Motivado</h3>
+                        <p>Para salir a comerte el mundo.</p>
+                    </div>
+                    <span class="emotion-arrow">↗</span>
+                </a>
+
+                <a class="emotion-card emotion-love" href="enamorado.html">
+                    <span class="emotion-number">05</span>
+                    <span class="emotion-symbol">♡</span>
+                    <div class="emotion-info">
+                        <span class="emotion-label">CONEXIÓN ESPECIAL</span>
+                        <h3>Enamorado</h3>
+                        <p>Cuando alguien lo cambia todo.</p>
+                    </div>
+                    <span class="emotion-arrow">↗</span>
+                </a>
+
+                <a class="emotion-card emotion-stress" href="estresado.html">
+                    <span class="emotion-number">06</span>
+                    <span class="emotion-symbol">✧</span>
+                    <div class="emotion-info">
+                        <span class="emotion-label">ENCUENTRA TU PAZ</span>
+                        <h3>Estresado</h3>
+                        <p>Un momento para volver a ti.</p>
+                    </div>
+                    <span class="emotion-arrow">↗</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="discovery-banner">
+            <div class="banner-glow"></div>
+            <div>
+                <span class="section-kicker">02 / TU PRÓXIMO DESCUBRIMIENTO</span>
+                <h2>Tu próxima canción<br>favorita está <span>esperando.</span></h2>
+                <p>Explora nuestra biblioteca y encuentra el sonido que encaja contigo.</p>
+            </div>
+            <a href="descubrir.html" class="button-primary">Entrar en la biblioteca <span>↗</span></a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a href="index.html" class="footer-brand">ACORDE<span>.</span></a>
+        <p>Cada emoción tiene su banda sonora.</p>
+        <span>© 2026 ACORDE · FEEL EVERY FREQUENCY</span>
+    </footer>
+
+</body>
 </html>
